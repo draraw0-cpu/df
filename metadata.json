@@ -1,0 +1,6 @@
+{
+  "name": "DeltaFPS 60",
+  "description": "Trợ lý chẩn đoán khóa 25 FPS, tối ưu 60 FPS cho Delta Force Mobile (Garena) bằng đo phần cứng thực tế, Gemini High Thinking, Google Search và Studio ảnh 1K-4K.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
